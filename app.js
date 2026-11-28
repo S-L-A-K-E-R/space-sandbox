@@ -2,7 +2,7 @@
 const P=GalaxyPhysics,S=GalaxyPresets,V=P.V,$=id=>document.getElementById(id),canvas=$('universe'),ctx=canvas.getContext('2d');
 let bodies=P.solar(),elapsed=0,paused=true,warp=10,warps=[1,10,50,100,250,500,1000],scenario='SOL SYSTEM',presetId='solar',epochMs=null,selected=bodies[0].id,placement=null,session=false,showGrid=true,showTrails=true,showLabels=true,physical=false,following=false,category='All',W=0,H=0,DPR=1,frameTime=0,lag=false,toastTimer,projected=[],pointer=null,drag=null;
 let pendingLaunch=null;
-let showForces=true,forceScale='log',forcePanelOpen=true,lastForceRefresh=-Infinity;
+let showForces=false,forceScale='log',forcePanelOpen=true,lastForceRefresh=-Infinity;
 const AU_DAY2_TO_SI=149597870700/(86400**2),FORCE_TO_N=1.98847e30*AU_DAY2_TO_SI;
 const camera={yaw:.25,pitch:.88,distance:68,target:[0,0,0]}, cats=[['All','✦'],['Stars','☀'],['Planets','◉'],['Moons','☾'],['Small bodies','☄'],['Exotics','◎']];
 const rng=seed=>()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};const rnd=rng(8611),stars=Array.from({length:1900},()=>{let z=rnd()*2-1,t=rnd()*Math.PI*2,r=Math.sqrt(1-z*z);return {p:[r*Math.cos(t),z,r*Math.sin(t)],size:.3+rnd()**4*1.5,a:.15+rnd()*.7,color:rnd()>.84?'#9dc5ff':rnd()>.85?'#ffe3b7':'#e5efff'}});

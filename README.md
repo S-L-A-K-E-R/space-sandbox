@@ -36,7 +36,7 @@ Dragging aims in the XZ orbital plane; enter elevation for an inclined launch. V
 
 ## Force analysis
 
-Select any body to inspect its gravitational interactions. Amber dashed arrows show each other body's pull; the thicker cyan arrow is the vector sum. The viewport's **↗** button hides or restores the overlay. The inspector reports net force in newtons, XYZ force components, net acceleration in m/s², and all source magnitudes ranked by their share of the sum of individual magnitudes (not the net force). Hover a source row for its XYZ components. These values update during play, while paused, and after edits.
+Select any body to inspect its gravitational interactions. Amber dashed arrows show each other body's pull; the thicker cyan arrow is the vector sum. The overlay is hidden by default; use the viewport's **↗** button to show or hide it. The inspector reports net force in newtons, XYZ force components, net acceleration in m/s², and all source magnitudes ranked by their share of the sum of individual magnitudes (not the net force). Hover a source row for its XYZ components. These values update during play, while paused, and after edits.
 
 Arrows are camera-projected 3D directions with relative screen lengths. Logarithmic scaling is the default so weak forces remain visible; choose Linear to compare magnitudes proportionally before projection. End-on or very small arrows may be invisible; only the strongest few sources get viewport labels, but every source remains in the list. Zero net force has no resultant arrow. Diagnostics share the integrator's softened Newtonian gravity formula; no other physical forces are modeled.
 
