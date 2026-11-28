@@ -1,4 +1,4 @@
-/* CODEX Galaxy — deterministic scenario library. */
+/* Space Sandbox — deterministic scenario library. */
 (function(root){
 const buildPresets=function buildPresets(P) {
   'use strict';

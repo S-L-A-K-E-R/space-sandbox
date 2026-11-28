@@ -1,4 +1,4 @@
-# CODEX Galaxy
+# Space Sandbox
 
 **Build worlds. Bend orbits. Rewrite the sky.**
 
@@ -23,6 +23,8 @@ Then visit `http://localhost:8000`. Alternatively, publish the repository root u
 - Orbit, pan, zoom, track an object, show reference rings, show recorded trails, and toggle enhanced vs physical radii.
 - Pause or play; time warp from 1× to 1000×, with an accuracy-budget warning and throttling during difficult encounters.
 - Save a system locally or export/import a portable JSON file. The snapshot preserves positions, velocities and simulated time, not trail history or camera state.
+
+Existing browser saves from the previous project name remain readable on the same origin; new saves and JSON exports use Space Sandbox naming.
 
 ## Custom launch velocity
 

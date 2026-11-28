@@ -1,4 +1,4 @@
-/* CODEX Galaxy — exploration mission control. */
+/* Space Sandbox — exploration mission control. */
 (function flightUI(){
 'use strict';
 const P=GalaxyPhysics,F=GalaxyFlight,V=P.V,$=id=>document.getElementById(id),canvas=$('flightMap'),ctx=canvas.getContext('2d');

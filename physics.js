@@ -1,4 +1,4 @@
-/* CODEX Galaxy — Newtonian gravity in AU, solar masses and days. */
+/* Space Sandbox — Newtonian gravity in AU, solar masses and days. */
 (function(root){
 'use strict';
 const G=0.0002959122082855911, EARTH=3.0034896e-6, R_EARTH=4.26352e-5, R_SUN=0.00465047;

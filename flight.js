@@ -1,4 +1,4 @@
-/* CODEX Galaxy — deterministic spacecraft prediction and replay. */
+/* Space Sandbox — deterministic spacecraft prediction and replay. */
 (function(root){
 const buildFlight=function buildFlight(P){
 'use strict';
